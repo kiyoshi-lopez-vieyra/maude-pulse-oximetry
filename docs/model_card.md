@@ -45,7 +45,7 @@ The mix changes a lot between periods (e.g. `patient_contact` 9 vs 20, `display`
 - **Result:** of the 52 flagged labels, the author changed 45 and kept 7 (with reasons). Applying the refined rule changed one more row, one kept label received a secondary label, and the author corrected 3 rows on his own: 50 rows changed in total (`labels/audit_log.csv`). Rule refined: "only turns off" → `power_battery`; "turns off and on by itself" → `software_behavior`.
 - **Main cause of inconsistencies:** probably fatigue and drop-down mis-clicks. Agreement between the author's labels and the assistant's independent reading was 88% in the first 50 rows (labeled while discussing the rules) and 58–76% in later blocks of 50.
 - **Pre-audit labels are kept** (`labels/sample_to_label_v1_before_audit.xlsx`) and their results are reported below.
-- **Consistency re-test:** 30 random reports to be re-labeled blind by the author after one week (`src/consistency.py`, `labels/relabel_30.xlsx`): TODO.
+- **Consistency re-test (2026-12-25):** the author re-labeled 30 random reports one month later without seeing the first labels. Agreement with the final labels: 80% (24 of 30; 95% CI 63–90%), Cohen's kappa 0.77. Agreement with the pre-audit labels: 73%, kappa 0.69. Two of the six disagreements were `accuracy` vs `signal_acquisition`. The author consulted the written rules during the re-test, including two rule questions to the AI assistant (power cycling and missing display segments). Details: `results/classification/consistency.json`.
 - **Confidence:** the author marked 289 of 300 labels as confidence 3, 11 as 2.
 
 ## Metrics (test set, date split)

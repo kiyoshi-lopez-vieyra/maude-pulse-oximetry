@@ -1,0 +1,85 @@
+{
+  "n": 30,
+  "final_labels": {
+    "agreement": 0.8,
+    "cohen_kappa": 0.768,
+    "disagreements": [
+      {
+        "label_id": "6",
+        "first": "accuracy",
+        "second": "signal_acquisition"
+      },
+      {
+        "label_id": "53",
+        "first": "alarm",
+        "second": "power_battery"
+      },
+      {
+        "label_id": "161",
+        "first": "power_battery",
+        "second": "software_behavior"
+      },
+      {
+        "label_id": "179",
+        "first": "accuracy",
+        "second": "signal_acquisition"
+      },
+      {
+        "label_id": "216",
+        "first": "software_behavior",
+        "second": "physical_damage"
+      },
+      {
+        "label_id": "252",
+        "first": "power_battery",
+        "second": "physical_damage"
+      }
+    ]
+  },
+  "pre_audit_labels": {
+    "agreement": 0.733,
+    "cohen_kappa": 0.69,
+    "disagreements": [
+      {
+        "label_id": "6",
+        "first": "accuracy",
+        "second": "signal_acquisition"
+      },
+      {
+        "label_id": "53",
+        "first": "alarm",
+        "second": "power_battery"
+      },
+      {
+        "label_id": "123",
+        "first": "power_battery",
+        "second": "software_behavior"
+      },
+      {
+        "label_id": "179",
+        "first": "accuracy",
+        "second": "signal_acquisition"
+      },
+      {
+        "label_id": "216",
+        "first": "software_behavior",
+        "second": "physical_damage"
+      },
+      {
+        "label_id": "252",
+        "first": "power_battery",
+        "second": "physical_damage"
+      },
+      {
+        "label_id": "258",
+        "first": "signal_acquisition",
+        "second": "display"
+      },
+      {
+        "label_id": "294",
+        "first": "software_behavior",
+        "second": "display"
+      }
+    ]
+  }
+}

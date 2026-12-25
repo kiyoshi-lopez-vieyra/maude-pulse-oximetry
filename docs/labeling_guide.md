@@ -49,7 +49,7 @@ Label the failure the reporter presents as the **main complaint** (usually the f
 - Sample: 300 reports drawn by `src/make_label_sample.py` (seed 42, exact duplicate texts removed, stratified: 60 before 2014, 120 in 2014–2019, 120 in 2020 or later).
 - Planned evaluation split by date: train on reports received up to 2019, test on reports from 2020 onward. This mimics real use (a model built on the past, applied to new reports) and limits leakage from template texts.
 - Labels are assigned **before** seeing any model prediction.
-- Re-label 30 random reports after one week, without looking at the first labels, to check consistency: `python src/consistency.py --create` makes `labels/relabel_30.xlsx`; after labeling, `python src/consistency.py` reports agreement and Cohen's kappa. Result: TODO.
+- Re-label 30 random reports after one week, without looking at the first labels, to check consistency: `python src/consistency.py --create` makes `labels/relabel_30.xlsx`; after labeling, `python src/consistency.py` reports agreement and Cohen's kappa. Result (2026-12-25): 80% agreement, Cohen's kappa 0.77.
 - Any labels suggested by a language model go in a separate column, are evaluated against the manual labels, and never replace them.
 
 ## Decisions log
